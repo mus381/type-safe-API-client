@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json.schemastore.org/package",
+  "name": "@gnmusa/type-safe-api-client",
+  "version": "1.0.0",
+  "description": "A type-safe client for the JSONPlaceholder API.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "typescript",
+    "api-client",
+    "http-client",
+    "jsonplaceholder",
+    "type-safe",
+    "axios"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "ISC",
+  "homepage": "https://github.com/your-npm-username/type-safe-api-client#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-npm-username/type-safe-api-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-npm-username/type-safe-api-client/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "@types/node": "^22.0.0"
+  }
+}
